@@ -1,0 +1,2 @@
+# LogisticRegressionPRactice
+Daily logisticregression
